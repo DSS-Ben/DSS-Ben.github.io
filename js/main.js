@@ -102,7 +102,7 @@
       c.hidden = !match;
       if (match) { shown++; c.classList.add('in'); }
     });
-    ['start', 'more'].forEach(function (g) {
+    ['nasty', 'gundem', 'ai-product-video', 'glas', 'flvr-shot', 'baglyra', 'vape-at-home'].forEach(function (g) {
       var grid = document.querySelector('.grid[data-group="' + g + '"]');
       var any = grid && grid.querySelector('.card:not([hidden])');
       [].forEach.call(document.querySelectorAll('[data-group="' + g + '"]'), function (el) { el.hidden = !any; });
