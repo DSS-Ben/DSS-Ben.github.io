@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KaraokeMe, “The Voice” — a 45-second AI-produced commercial — Benjamin Alvis</title>
+<meta name="description" content="KaraokeMe “The Voice” by Benjamin Alvis: a 45-second AI-produced commercial in Full HD 1080p, from brief and brand research through reference assets, storyboard, prompt, test and final film.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  body{margin:0;background:#050505}
+  .k-wrap{background:#fff;color:#111;font-family:'Inter Tight',system-ui,sans-serif;padding:clamp(40px,6vw,72px) 20px}
+  .k-wrap .inner{max-width:900px;margin:0 auto}
+  .k-wrap img{display:block;width:100%;height:auto;border-radius:18px}
+  .k-wrap figure{margin:28px 0}
+  .k-wrap figcaption{font-size:13px;line-height:1.5;color:#6e6e73;margin-top:10px}
+  .k-wrap h2{font-size:clamp(24px,3.4vw,32px);line-height:1.2;letter-spacing:-.02em;margin:48px 0 10px}
+  .k-wrap h3{font-size:19px;line-height:1.35;margin:28px 0 6px}
+  .k-wrap p{font-size:18px;line-height:1.55;color:#424245;max-width:62ch;margin:0 0 14px}
+  .k-wrap p.lead{font-size:20px}
+  .k-wrap li{font-size:18px;line-height:1.55;color:#424245;max-width:62ch;margin-bottom:12px}
+  .k-wrap .meta{font-size:14px;line-height:1.6;color:#6e6e73}
+  .k-wrap .meta strong{color:#111}
+  .k-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .k-grid figure{margin:0}
+  @media (max-width:640px){.k-grid{grid-template-columns:1fr}}
+  .v-wrap{background:#0a0a0a;color:#fff;font-family:'Inter Tight',system-ui,sans-serif;padding:48px 20px 64px}
+  .v-wrap figure{max-width:480px;margin:0 auto}
+  .v-wrap video{display:block;width:100%;aspect-ratio:9/16;border:0;background:#000;border-radius:18px}
+  .v-wrap figcaption{font-size:13px;line-height:1.5;color:rgba(255,255,255,.6);margin-top:12px;text-align:center}
+</style>
+</head>
+<body>
+<section class="k-wrap">
+  <div class="inner">
+    <p style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#6e6e73;font-weight:600;margin:0 0 12px">Project 12 — KaraokeMe, AI video production</p>
+    <h1 style="font-size:clamp(36px,5vw,60px);line-height:1.08;letter-spacing:-.02em;font-weight:700;margin:0 0 14px">KaraokeMe, “The Voice”</h1>
+    <p class="lead">A 45-second AI-produced commercial. KaraokeMe takes the singer’s voice out of any song, so I made the voice visible: a ribbon of golden light that escapes the song when she taps <em>Create free</em>, leaving only the music for her to sing to. Her bedroom becomes a stage, then reality comes back.</p>
+    <p><strong style="color:#111">Deliverable:</strong> 9:16 vertical film, 1080 × 1920, 24 fps, 48.5 s (45 s generated + 3.5 s designed end card), native soundtrack. Full HD 1080p.</p>
+    <p><strong style="color:#111">My role:</strong> art direction, brand research, asset design, prompt direction and edit. Made in December 2026.</p>
+    <p class="meta"><strong>Tools:</strong> Higgsfield (Soul Cinema, Seedream 5.0 Pro, GPT Image 2.6 for images; HappyWan for video) · Claude · Python (Pillow) · FFmpeg</p>
+    <p style="margin:18px 0 0"><a href="https://dss-ben.github.io/" style="color:#007AFF;font-weight:600;font-size:14px">← Back to portfolio</a></p>
+  </div>
+</section>
+
+<div class="v-wrap">
+  <figure>
+    <video controls playsinline preload="metadata" poster="cover.jpg" src="karaokeme-the-voice-45s-1080p.mp4" title="KaraokeMe — The Voice, 45-second AI-produced commercial"></video>
+    <figcaption>48.5 seconds, Full HD 1080 × 1920 at 24 fps, with native soundtrack. AI-generated film.</figcaption>
+  </figure>
+</div>
+
+<section class="k-wrap">
+  <div class="inner">
+    <h2>How the film was made</h2>
+    <p>This is the whole workflow, in order. Nothing here is a first generation: every step was directed, checked, and revised before the next one started.</p>
+
+    <h3>1. Brief and concept</h3>
+    <p>The brief was a 45-second vertical commercial for karaokeme.app, no voice-over, realistic and warm with a touch of magic, fully AI-produced, with the real brand shown faithfully. Four concepts were explored: the voice escaping the song, shower-to-stadium, the voice as a thread, and lyric rain.</p>
+    <p>I chose “The voice escapes” because the fantasy image <em>is</em> the product demo. The voice leaving the song is exactly what the app does (vocal removal), so the story explains the feature with no words. It runs on one actress, one location and one prop, which keeps the AI consistent, and it has a clean arc that lands on the logo. The beat sheet times every moment so the story ends exactly at 45.0 s.</p>
+
+    <h3>2. Brand research</h3>
+    <p>I studied karaokeme.app in a browser and read the design tokens straight from the site’s CSS instead of guessing from pixels: black #000, surfaces #1C1C1E / #2C2C2E, text #F5F5F7, and one accent, coral pink #FF375F. Type is SF Pro, buttons are full pills with a pink glow.</p>
+    <p>The brand is carried through the whole film: the actress wears the brand’s black and pink, a pink LED strip lives behind her bed and becomes the stage’s light line, the phone case is coral pink, and the phone screen shows the real homepage.</p>
+    <figure>
+      <img src="brand-board.png" alt="KaraokeMe brand board: black, coral pink #FF375F, SF Pro, full-pill buttons" width="1920" height="1080" loading="lazy">
+      <figcaption>Brand board, built from the live site’s own tokens.</figcaption>
+    </figure>
+
+    <h3>3. Reference assets</h3>
+    <p>The video model is given separate references, each with one job (identity, place, prop, effect), so nothing is composited and every reference stays reusable. Selected images are the ones that made the film; alternates were kept to show the selection process.</p>
+    <figure>
+      <img src="ref-character-sheet.png" alt="Character sheet: Mia, front, back and portrait, from an existing influencer photo" width="2720" height="1536" loading="lazy">
+      <figcaption>Character sheet (Seedream 5.0 Pro). Front, back and portrait, from an existing influencer photo. Best at whole-image edits that keep skin and fabric texture; a neutral white sheet, so the film supplies the light.</figcaption>
+    </figure>
+    <figure>
+      <img src="ref-bedroom.png" alt="Selected bedroom location: empty bedroom with space for the action" width="1152" height="2048" loading="lazy">
+      <figcaption>Bedroom (Soul Cinema). Built empty with “space for the action” and an exact camera position. Photographic light and texture.</figcaption>
+    </figure>
+    <figure>
+      <img src="ref-stage.png" alt="Same bedroom transformed into a concert stage" width="1536" height="2720" loading="lazy">
+      <figcaption>The same bedroom as a stage (Seedream 5.0 Pro edit). It keeps the layout and camera and changes only space and light, so the model knows both ends of the transformation.</figcaption>
+    </figure>
+    <figure>
+      <img src="ref-phone-hairbrush.png" alt="Phone and hairbrush prop sheet, with the real KaraokeMe homepage on screen" width="2688" height="1520" loading="lazy">
+      <figcaption>Phone + hairbrush prop sheet (GPT Image 2.6). Best at faithful text: the real homepage and a rebuilt lyrics screen stayed readable.</figcaption>
+    </figure>
+    <figure>
+      <img src="ref-voice-ribbon.png" alt="The Voice effect: a ribbon of liquid-gold light" width="1152" height="2048" loading="lazy">
+      <figcaption>“The Voice” effect (Soul Cinema). It defines the material of the effect — liquid-gold light, not foil — so it stays consistent.</figcaption>
+    </figure>
+
+    <h3>4. Storyboard</h3>
+    <p>The film is 9 shots plus the end card, each with a timecode, framing, action and sound cue. The storyboard sheet and the stills below are taken from the final film, so the board matches what was delivered exactly.</p>
+    <figure>
+      <img src="storyboard.png" alt="Storyboard: 45 seconds, 9 shots plus end card, 9:16" width="2364" height="2310" loading="lazy">
+      <figcaption>Storyboard — 45 s, 9 shots + end card, 9:16. 01 The tap · 02 The voice escapes · 03 Out the window · 04 First line · 05 The room changes · 06 The stage · 07 The big note · 08 The crowd · 09 Back to reality · 10 End card.</figcaption>
+    </figure>
+    <div class="k-grid">
+      <figure>
+        <img src="shot-02-voice-escapes.png" alt="Shot 2: the voice escapes as a ribbon of gold light" width="1080" height="1920" loading="lazy">
+        <figcaption>Shot 02 — The voice escapes (4.0–9.0 s).</figcaption>
+      </figure>
+      <figure>
+        <img src="shot-06-stage.png" alt="Shot 6: the bedroom is a concert stage" width="1080" height="1920" loading="lazy">
+        <figcaption>Shot 06 — The stage (24.0–30.0 s).</figcaption>
+      </figure>
+      <figure>
+        <img src="shot-07-big-note.png" alt="Shot 7: the big note, low-angle close-up" width="1080" height="1920" loading="lazy">
+        <figcaption>Shot 07 — The big note (30.0–36.0 s).</figcaption>
+      </figure>
+    </div>
+
+    <h3>5. The video prompt</h3>
+    <p>The film was generated in a single 45-second pass on HappyWan (Alibaba’s video model, References mode, native audio) using a structured prompt: a purpose and format header with the first frame already in motion; a reference roster saying what each image defines and what it does not; cast and world vocabulary (MIA, BEDROOM, STAGE, THE VOICE) named once and reused exactly; global rules for look, camera, performance, and how the lyrics are drawn (light, never readable letters); nine timed shots, each starting with “First frame:” and ending with its own camera note; a music arc directed in words — an original song with a lead vocal, the vocal disappearing at 12 s, her singing over the instrumental, a swell at the stage, a hard cut at 40 s; and an “always true” block: one woman, one phone, one voice ribbon, layout locked, no text or logos.</p>
+
+    <h3>6. Test, review, revise</h3>
+    <p><strong style="color:#111">480p draft (45 credits):</strong> all 9 beats landed in order and on time, identity held in every shot, and the room and stage matched their references. One note: in the last shot she stood laughing instead of falling onto the bed.</p>
+    <p><strong style="color:#111">One-note revision:</strong> the ending was rewritten as a timed physical sequence — “at 41.5 s she turns, steps back and falls backwards onto the bed… from 43.0 s she lies on her back”.</p>
+    <p><strong style="color:#111">1080p final (180 credits):</strong> everything held, and the fall landed exactly on time.</p>
+    <figure>
+      <img src="frames-final-1080p.jpg" alt="Frame grid of the 1080p final, one frame every 2.5 seconds" width="1440" height="1335" loading="lazy">
+      <figcaption>1080p final — one frame every 2.5 s.</figcaption>
+    </figure>
+
+    <h3>7. Edit and end card</h3>
+    <p>The logo is designed, not generated, so it is pixel-exact. The end card was built in code from the site’s own tokens and microphone icon, following Apple’s interface principles: hierarchy (logo, then one tagline, then one pill CTA), one accent, tight tracking on large type, and a critically damped spring (no overshoot) easing everything in. A soft two-note chime is synthesised to land on the same frame as the logo. The film cross-fades into the end card at 44.5 s.</p>
+    <figure>
+      <img src="end-card-still.png" alt="End card: KaraokeMe logo, Turn any song into karaoke in 1 click, Try it free" width="1080" height="1920" loading="lazy">
+      <figcaption>End card — logo, tagline, one CTA. Designed in post, not generated.</figcaption>
+    </figure>
+
+    <h2>Result</h2>
+    <p>A 45-second commercial that explains the product without a word of voice-over, delivered in Full HD 1080p. About 241 Higgsfield credits in total: around 16 for all reference images, 45 for the 480p test and 180 for the 1080p final. Render times were about 20 min (480p) and 45 min (1080p).</p>
+    <p class="meta">The actress, the bedroom, the stage and the song are AI-generated and original; no real person or existing song is depicted. KaraokeMe, its name and logo belong to their owner; this film was made as a commercial for the app. The phone’s small print in shot 1 is AI-rendered; for paid placement, track the real UI onto the screen in the edit.</p>
+    <p style="margin:24px 0 0"><a href="https://dss-ben.github.io/" style="color:#007AFF;font-weight:600;font-size:14px">← Back to portfolio</a></p>
+  </div>
+</section>
+
+
+
+
+<footer style="background:#050505;color:rgba(255,255,255,.6);font-family:'Inter Tight',system-ui,sans-serif;font-size:13px;padding:28px 20px 40px;text-align:center"><a href="https://dss-ben.github.io/" style="color:#007AFF;font-weight:600">← Back to portfolio — Benjamin Alvis, Montreal</a></footer>
+</body>
+</html>
