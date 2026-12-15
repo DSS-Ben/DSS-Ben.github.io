@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nasty Juice, OG Series — 3D product renders in Blender — Benjamin Alvis</title>
+<meta name="description" content="Nasty Juice OG Series by Benjamin Alvis: five 30 mL salt bottles modelled, textured, lit and rendered in Blender Cycles, from wireframe and clay to a 300 dpi flavour menu and full HD product shots.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  body{margin:0;background:#050505}
+  .k-wrap{background:#fff;color:#111;font-family:'Inter Tight',system-ui,sans-serif;padding:clamp(40px,6vw,72px) 20px}
+  .k-wrap .inner{max-width:900px;margin:0 auto}
+  .k-wrap img{display:block;width:100%;height:auto;border-radius:18px}
+  .k-wrap figure{margin:28px 0}
+  .k-wrap figcaption{font-size:13px;line-height:1.5;color:#6e6e73;margin-top:10px}
+  .k-wrap h2{font-size:clamp(24px,3.4vw,32px);line-height:1.2;letter-spacing:-.02em;margin:48px 0 10px}
+  .k-wrap h3{font-size:19px;line-height:1.35;margin:28px 0 6px}
+  .k-wrap p{font-size:18px;line-height:1.55;color:#424245;max-width:62ch;margin:0 0 14px}
+  .k-wrap p.lead{font-size:20px}
+  .k-wrap .meta{font-size:14px;line-height:1.6;color:#6e6e73}
+  .k-wrap .meta strong{color:#111}
+  .k-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .k-grid figure{margin:0}
+  .k-grid5{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+  .k-grid5 figure{margin:0}
+  @media (max-width:640px){.k-grid{grid-template-columns:1fr}.k-grid5{grid-template-columns:repeat(2,1fr)}}
+  .h-wrap{background:#0a0a0a;color:#fff;font-family:'Inter Tight',system-ui,sans-serif;padding:48px 20px 64px}
+  .h-wrap figure{max-width:1100px;margin:0 auto}
+  .h-wrap img{display:block;width:100%;height:auto;border-radius:18px}
+  .h-wrap figcaption{font-size:13px;line-height:1.5;color:rgba(255,255,255,.6);margin-top:12px;text-align:center}
+</style>
+</head>
+<body>
+<section class="k-wrap">
+  <div class="inner">
+    <p style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#6e6e73;font-weight:600;margin:0 0 12px">Project 13 — Nasty Juice, 3D product design</p>
+    <h1 style="font-size:clamp(36px,5vw,60px);line-height:1.08;letter-spacing:-.02em;font-weight:700;margin:0 0 14px">Nasty Juice, OG Series in 3D</h1>
+    <p class="lead">Five flavours, one bottle, built from scratch in 3D. I modelled the 30 mL salt bottle and its child-proof cap, rebuilt the labels at print resolution with real metallic foil, then lit and rendered the whole OG Series line: a 300 dpi flavour menu, catalogue shots for e-commerce, and a full process breakdown.</p>
+    <p><strong style="color:#111">Deliverable:</strong> flavour menu artwork at 300 dpi (3375 × 1617), five studio bottle renders at 3200 × 4800, uniform-pose sets in warm and white light, 4K collection lineups, and packed Blender scenes. Full HD and beyond.</p>
+    <p><strong style="color:#111">My role:</strong> 3D modelling, label and foil-mask production, look-dev, lighting and rendering. Made in December 2026.</p>
+    <p class="meta"><strong>Tools:</strong> Blender 5.1 (Cycles) · Python (label pipeline) · Photoshop</p>
+    <p style="margin:18px 0 0"><a href="https://dss-ben.github.io/" style="color:#007AFF;font-weight:600;font-size:14px">← Back to portfolio</a></p>
+  </div>
+</section>
+
+<div class="h-wrap">
+  <figure>
+    <img src="hero-og-series.jpg" alt="Nasty Juice OG Series flavour menu: five black 30 mL bottles floating over a red-orange light band with a neon ring, OG SERIES title behind them" width="3375" height="1617">
+    <figcaption>The flavour menu, 3375 × 1617 at 300 dpi. Cush Man centre, the title tucked behind the bottles.</figcaption>
+    <p style="text-align:center;margin:18px 0 0"><a href="https://drive.google.com/uc?id=1qgVUPyzipoIPTiKa59xQ8DenK7rcW0bJ&amp;export=download" style="display:inline-block;background:#FF375F;color:#fff;font-weight:600;font-size:15px;text-decoration:none;padding:12px 22px;border-radius:999px">Download the full asset package — 326 MB</a></p>
+    <p style="text-align:center;font-size:13px;line-height:1.5;color:rgba(255,255,255,.6);margin:10px 0 0">Print TIFFs, 16-bit transparent PNGs, 1200 dpi labels and the packed Blender scenes.</p>
+  </figure>
+</div>
+
+<section class="k-wrap">
+  <div class="inner">
+    <h2>How it was built</h2>
+    <p>Nothing here is a photo and nothing is AI-generated. Every bottle is real geometry, so the line can be re-posed, re-lit and re-rendered for any format without a reshoot.</p>
+
+    <h3>1. The bottle</h3>
+    <p>The mesh runs about 138,000 faces, 97% quads and 0 n-gons. The cap threads and the bottle neck helices are generated from a single profile with a Screw modifier, wall thickness comes from Solidify, and both stay editable. The exploded view shows every real part: cap, inner cap with its threads and ratchet ring, plug, neck threads and body.</p>
+    <figure>
+      <img src="process-breakdown-sheet.jpg" alt="Process sheet: wireframe topology, clay, finished Cush Man bottle, exploded components" width="3840" height="2160" loading="lazy">
+      <figcaption>Topology, clay, look-dev, breakdown. 138K faces, 97% quads, 0 n-gons.</figcaption>
+    </figure>
+    <div class="k-grid">
+      <figure>
+        <img src="process-01-wireframe.jpg" alt="Wireframe: clean quad topology over dark clay" width="2400" height="3200" loading="lazy">
+        <figcaption>01 — Wireframe. The real quad topology.</figcaption>
+      </figure>
+      <figure>
+        <img src="process-02-clay.jpg" alt="Clay render: form and proportions, untextured" width="2400" height="3200" loading="lazy">
+        <figcaption>02 — Clay. Form and proportions first.</figcaption>
+      </figure>
+      <figure>
+        <img src="process-04-exploded-wireframe.jpg" alt="Exploded wireframe: cap, inner cap, plug, neck and body pulled apart" width="2400" height="3200" loading="lazy">
+        <figcaption>03 — Exploded wireframe. Every part is modelled.</figcaption>
+      </figure>
+      <figure>
+        <img src="process-03-textured-final.jpg" alt="Finished Cush Man bottle with label, foil and materials" width="2400" height="3200" loading="lazy">
+        <figcaption>04 — Look-dev. Label, foil and materials on.</figcaption>
+      </figure>
+    </div>
+
+    <h3>2. Labels and foil</h3>
+    <p>Labels were rebuilt from the supplier PDFs at 1200 dpi (4630 × 1796), die-cut line removed, bilingual nicotine line set to match the template. The foil mask is built from the exact vector shapes in the logo ink, so only the Nasty Juice logo, its circular tagline and the flavour name are metallic, exactly like the printed bottle.</p>
+    <figure>
+      <img src="label-pipeline-sheet.jpg" alt="Label pipeline sheet: label texture beside its foil mask, all five flavours" width="3840" height="2160" loading="lazy">
+      <figcaption>The label pipeline: texture beside foil mask, all five flavours. A script rebuilds both from a new supplier PDF.</figcaption>
+    </figure>
+
+    <h3>3. Lighting the line</h3>
+    <p>The menu sits on a soft diagonal light band, deep red to peach, with a neon ring behind the bottles, warm rim lights and a ring light behind the camera for the circular metallic reflections. No hard light sources. The OG SERIES title was laid in after rendering so the reds stay exact, tucked behind the bottles with a mask rendered from the scene itself.</p>
+    <figure>
+      <img src="hero-alternate.jpg" alt="Alternate flavour menu composition: five bottles fanned on the diagonal light band, no title" width="3375" height="1617" loading="lazy">
+      <figcaption>The alternate composition: same scene, more room for copy.</figcaption>
+    </figure>
+    <figure>
+      <img src="lineup-warm-4k.jpg" alt="Collection lineup in warm studio light, 4K" width="3840" height="2160" loading="lazy">
+      <figcaption>Collection lineup, warm light. 3840 × 2160.</figcaption>
+    </figure>
+    <figure>
+      <img src="lineup-white-4k.jpg" alt="Collection lineup in clean neutral white light, 4K" width="3840" height="2160" loading="lazy">
+      <figcaption>The same lineup in neutral white: true black plastic, crisp highlights, for catalogue use.</figcaption>
+    </figure>
+
+    <h3>4. The five flavours</h3>
+    <p>Each bottle also renders alone, front and square to camera at 3200 × 4800 on transparency, ready for product pages. One identical pose across the line, so the five align pixel for pixel in a grid.</p>
+    <div class="k-grid5">
+      <figure><img src="bottle-cush-man.jpg" alt="Cush Man, mango" width="3200" height="4800" loading="lazy"><figcaption>Cush Man · Mango</figcaption></figure>
+      <figure><img src="bottle-bad-blood.jpg" alt="Bad Blood, blackcurrant" width="3200" height="4800" loading="lazy"><figcaption>Bad Blood · Blackcurrant</figcaption></figure>
+      <figure><img src="bottle-slow-blow.jpg" alt="Slow Blow, pineapple lemonade" width="3200" height="4800" loading="lazy"><figcaption>Slow Blow · Pineapple Lemonade</figcaption></figure>
+      <figure><img src="bottle-trap-queen.jpg" alt="Trap Queen, strawberry" width="3200" height="4800" loading="lazy"><figcaption>Trap Queen · Strawberry</figcaption></figure>
+      <figure><img src="bottle-asap-grape.jpg" alt="ASAP Grape, grape" width="3200" height="4800" loading="lazy"><figcaption>ASAP Grape · Grape</figcaption></figure>
+    </div>
+
+    <h2>Result</h2>
+    <p>A complete 3D product system for the OG Series: print-ready menu artwork, e-commerce bottle shots in two lightings, composition poses that rebuild the hero by hand, and packed Blender scenes that open anywhere with no missing textures. A new flavour is a label swap and a re-render, not a photoshoot.</p>
+    <p class="meta">Nasty Juice, its name and labels belong to their owner; these renders were made for Digital Smoke Supplies. Colour management: AgX, Medium High Contrast.</p>
+    <p style="margin:28px 0 0"><a href="https://drive.google.com/uc?id=1qgVUPyzipoIPTiKa59xQ8DenK7rcW0bJ&amp;export=download" style="display:inline-block;background:#FF375F;color:#fff;font-weight:600;font-size:15px;text-decoration:none;padding:12px 22px;border-radius:999px">Download the full asset package — 326 MB</a></p>
+    <p class="meta" style="margin:10px 0 0">Print TIFFs, 16-bit transparent PNGs, 1200 dpi labels and the packed Blender scenes.</p>
+    <p style="margin:24px 0 0"><a href="https://dss-ben.github.io/" style="color:#007AFF;font-weight:600;font-size:14px">← Back to portfolio</a></p>
+  </div>
+</section>
+
+<footer style="background:#050505;color:rgba(255,255,255,.6);font-family:'Inter Tight',system-ui,sans-serif;font-size:13px;padding:28px 20px 40px;text-align:center"><a href="https://dss-ben.github.io/" style="color:#007AFF;font-weight:600">← Back to portfolio — Benjamin Alvis, Montreal</a></footer>
+</body>
+</html>
