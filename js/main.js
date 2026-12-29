@@ -94,15 +94,15 @@
   var buttons = document.querySelectorAll('.filter');
   var cards = document.querySelectorAll('#work .card[data-discipline]');
   var status = document.getElementById('filter-status');
-  var LABELS = { brand: 'Brand', motion: 'Motion', digital: 'Digital', 'ai-video': 'AI Video' };
+  var LABELS = { brand: 'Brand', motion: 'Motion', digital: 'Digital', 'ai-video': 'AI Video', 'digital-art': 'Digital Art', illustrations: 'Illustrations' };
   function apply(filter) {
     var shown = 0;
     [].forEach.call(cards, function (c) {
-      var match = filter === 'all' || c.getAttribute('data-discipline') === filter;
+      var match = filter === 'all' || c.getAttribute('data-discipline').split(' ').indexOf(filter) !== -1;
       c.hidden = !match;
       if (match) { shown++; c.classList.add('in'); }
     });
-    ['nasty', 'gundem', 'ai-product-video', 'glas', 'flvr-shot', 'baglyra', 'vape-at-home'].forEach(function (g) {
+    ['dinner-lady', 'karaokeme', 'nasty', 'gundem', 'ai-product-video', 'glas', 'flvr-shot', 'baglyra', 'vape-at-home', 'illustration-experiments'].forEach(function (g) {
       var grid = document.querySelector('.grid[data-group="' + g + '"]');
       var any = grid && grid.querySelector('.card:not([hidden])');
       [].forEach.call(document.querySelectorAll('[data-group="' + g + '"]'), function (el) { el.hidden = !any; });
@@ -114,7 +114,7 @@
   // keep the counts honest if projects are added or removed
   [].forEach.call(buttons, function (b) {
     var f = b.getAttribute('data-filter'), n = 0;
-    [].forEach.call(cards, function (c) { if (f === 'all' || c.getAttribute('data-discipline') === f) n++; });
+    [].forEach.call(cards, function (c) { if (f === 'all' || c.getAttribute('data-discipline').split(' ').indexOf(f) !== -1) n++; });
     var cnt = b.querySelector('.count'); if (cnt) cnt.textContent = n;
   });
 
