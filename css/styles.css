@@ -22,7 +22,6 @@
   --digital: #ddf2e3; --digital-ink: #1f6b3a; --digital-line: #7cc79a;
   --ai-video: #ebe3fb; --ai-video-ink: #4c1d95; --ai-video-line: #b7a3e8;
   --digital-art: #ffe3ec; --digital-art-ink: #8a1c44; --digital-art-line: #f2a7c3;
-  --illustrations: #ffe3ec; --illustrations-ink: #8a1c44; --illustrations-line: #f2a7c3;
 
   --display: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
   --text: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
@@ -278,7 +277,6 @@ html:not(.js) .rise > span { transform: none; }
 .card[data-discipline="digital"] { --tint: var(--digital); --tint-ink: var(--digital-ink); }
 .card[data-discipline="ai-video"] { --tint: var(--ai-video); --tint-ink: var(--ai-video-ink); }
 .card[data-discipline~="digital-art"] { --tint: var(--digital-art); --tint-ink: var(--digital-art-ink); }
-.card[data-discipline~="illustrations"] { --tint: var(--illustrations); --tint-ink: var(--illustrations-ink); }
 .card-media img, .card-media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; transform: translate3d(0, var(--py, 0%), 0) scale(var(--ps, 1.14)); transition: scale .9s var(--ease-out); }
 .card-link:hover .card-media img, .card-link:hover .card-media video { --ps: 1.19; }
 .card.is-scroll { will-change: transform, opacity; transform-origin: 50% 100%; }

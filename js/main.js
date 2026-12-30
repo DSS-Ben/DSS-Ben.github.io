@@ -94,7 +94,7 @@
   var buttons = document.querySelectorAll('.filter');
   var cards = document.querySelectorAll('#work .card[data-discipline]');
   var status = document.getElementById('filter-status');
-  var LABELS = { brand: 'Brand', motion: 'Motion', digital: 'Digital', 'ai-video': 'AI Video', 'digital-art': 'Digital Art', illustrations: 'Illustrations' };
+  var LABELS = { brand: 'Brand', motion: 'Motion', digital: 'Digital', 'ai-video': 'AI Video', 'digital-art': 'Digital Art' };
   function apply(filter) {
     var shown = 0;
     [].forEach.call(cards, function (c) {
